@@ -1,1 +1,1 @@
-Welcome to the HarmonyBoard wiki!
+Welcome to the HarmonyBoard wiki. These pages will cover everything from configuring the plugin to using the API.
