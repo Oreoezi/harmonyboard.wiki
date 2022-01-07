@@ -31,3 +31,26 @@ lines:
  - "&b========================="
  - "&c========================="
 ```
+
+# Placeholders
+
+Placeholders are separated by `%`. The plugin has support for [PAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), but there are built-in placeholders.
+
+<details>
+  <summary>Built-in Placeholders</summary>
+
+```
+
+%health% - Shows the player health.
+%heath_hearts% - Shows the player health in hearts.
+%online% - Number of players connected to the server.
+%ping% - Player latency to the server in ms.
+%player% - Name of the player.
+%posx% - X coordinate with one decimal.
+%posy% - Y coordinate with one decimal.
+%posz% - Z coordinate with one decimal.
+%posxow% - X coordinate equivalent in the overworld (in nether * 8, otherwise just their x coordinate)
+%poszow% - Z coordinate equivalent in the overworld (in nether * 8, otherwise just their z coordinate)
+
+```
+</details>
