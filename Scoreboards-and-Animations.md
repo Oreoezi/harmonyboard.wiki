@@ -34,7 +34,13 @@ lines:
 
 # Placeholders
 
-Placeholders are separated by `%`. The plugin has support for [PAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), but there are built-in placeholders.
+Placeholders are separated by `%`. The plugin has support for [PAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and [Oraxen](https://www.spigotmc.org/resources/%E2%80%8D%E2%9C%85-25-%E2%98%84%EF%B8%8F-oraxen-add-items-blocks-armors-hats-food-furnitures-plants-and-gui.72448/) but there are built-in placeholders.
+
+### PAPI placeholders
+PAPI placeholders are handled by having their name between percentage signs like so ``%placeholder_name%``.
+
+### Oraxen Glyphs
+Oraxen glyphs are handled just like in your regular configs like so ``<glyph:name>``.
 
 <details>
   <summary>Built-in Placeholders</summary>
