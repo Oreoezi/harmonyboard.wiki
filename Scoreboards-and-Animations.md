@@ -1,8 +1,7 @@
 # Scoreboard
 A scoreboard consists of its title and lines and conditions. 
-Currently the only conditions that can be applied are the worlds and permissions in which a scoreboard can be active.
 
-Example:
+### Example
 ```
 title: "Awesome Scoreboard"
 lines:
@@ -17,13 +16,32 @@ conditions:
  worlds:
   - world_nether
   - world_the_end
- permission: "donator.perm"
+ events:
+  - JOINED
+ permissions: 
+  - donator.perm
+```
+### Conditions
+- worlds: A list of worlds in which the scoreboard can be viewed
+- permissions: A list of permissions that the player is required to have to view the scoreboard
+- events: A set of events that the player should have gone through in their respective time
+
+### Events
+```
+COMBAT - When the player is fighting another player
+ATTACK - When the player attacked an entity
+DAMAGE - When the player took damage
+JOINED - When the player has just joined
+FIRST_JOINED - When the player joined for the first time
+CHANGED_WORLD - When the player has just changed world
+MCMMO_LEVELUP - When the player leveled up on mcMMO
+MCMMO_LEVELDOWN - When the player leveled down on mcMMO
 ```
 
 # Animation
 
 An animation is composed of its frames and the delay in ticks between them. One tick is equal to a 20th of a second under normal circumstances.
-
+### Example
 ```
 delay: 5
 lines:
@@ -51,7 +69,7 @@ Oraxen glyphs are handled just like in your regular configs like so ``<glyph:nam
 %heath_hearts% - Shows the player health in hearts.
 %online% - Number of players connected to the server.
 %ping% - Player latency to the server in ms.
-%player% - Name of the player.
+%name% - Name of the player.
 %posx% - X coordinate with one decimal.
 %posy% - Y coordinate with one decimal.
 %posz% - Z coordinate with one decimal.
