@@ -18,7 +18,7 @@ Once enabled, it creates an sqlite file saving which players have their scoreboa
 
 You can change it to mysql by enabling mysql databases.
 
-```
+```yml
 mysql:
   enable: true
   host: "127.0.0.1"
