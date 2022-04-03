@@ -3,3 +3,4 @@ Welcome to the HarmonyBoard wiki. These pages will cover everything from configu
 * [Permissions and Commands](https://github.com/Oreoezi/HarmonyBoard/wiki/Permissions-and-Commands)
 * [config.yml](https://github.com/Oreoezi/HarmonyBoard/wiki/config.yml)
 * [API Usage](https://github.com/Oreoezi/HarmonyBoard/wiki/API-Usage)
+* [Languages](https://github.com/Oreoezi/HarmonyBoard/wiki/Languages)
